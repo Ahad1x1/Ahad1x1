@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 hi 👋🏻 i'm ABDUL AHAD
 ## 🚀 Currently Working On<br><br>- Developing AI-powered multilingual web applications.<br>- Building cybersecurity tools for network monitoring and vulnerability assessment.<br>- Learning advanced React, Flask, and secure backend development.<br>- Exploring ethical hacking, penetration testing, and network security.
 
 
